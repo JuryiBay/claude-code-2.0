@@ -1,0 +1,34 @@
+{
+  "name": "claude-code-2.0",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CLAUDE CODE 2.0 — a fully local, original terminal AI coding agent powered by a local LLM via Ollama. No cloud APIs, no API keys, zero runtime dependencies.",
+  "bin": {
+    "cc2": "src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit",
+    "test": "node --import tsx --test tests/tools.test.ts"
+  },
+  "keywords": [
+    "ai",
+    "coding-agent",
+    "local",
+    "ollama",
+    "cli",
+    "offline"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}
